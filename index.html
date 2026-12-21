@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waleed Web Studio | Digital Solutions</title>
+  <meta name="description" content="Professional websites for growing businesses.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7faff;
+      color: #14213d;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #1769e0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #263750;
+      margin-left: 20px;
+    }
+
+   .hero {
+  min-height: 600px;
+  padding: 130px 8%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f4fa, #ffffff);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 1.1;
+  max-width: 950px;
+  margin: 20px auto;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #1769e0;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 20px auto 35px;
+  color: #64748b;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+   .btn {
+  display: inline-block;
+  background: #14213d;
+  color: white;
+  padding: 15px 32px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(20, 33, 61, 0.15);
+}
+
+.btn:hover {
+  background: #1769e0;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(23, 105, 224, 0.25);
+}
+
+    section {
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    .services {  gap: 22px;
+      margin-top: 35px;
+    }
+
+  .service {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #e8edf5;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.service:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(20, 33, 61, 0.10);
+  border-color: #1769e0;
+}
+
+.service h3 {
+  color: #14213d;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.service p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+    footer {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 28px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 14px;
+      }
+
+      .hero {
+        padding: 75px 6%;
+      }
+    }
+/* WhatsApp Button */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: white;
+  padding: 15px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+}
+
+.whatsapp-btn:hover {
+  background: #1da851;
+}
+#portfolio {
+  background: #eef3fa;
+  padding: 90px 8%;
+}
+
+#portfolio h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+  color: #14213d;
+}
+
+#portfolio > p {
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.portfolio-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.service h3 {
+  font-size: 19px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.service {
+  min-width: 0;
+  overflow: hidden;
+}
+#portfolio .services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+#portfolio .service {
+  min-width: 0;
+  padding: 20px;
+}
+
+#portfolio .portfolio-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  #portfolio .services {
+    grid-template-columns: 1fr;
+  }
+}
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-buttons a {
+  display: inline-block;
+  background: #14213d;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-buttons a:hover {
+  background: #1769e0;
+  transform: translateY(-3px);
+}
+footer {
+  background: #14213d;
+  color: #ffffff;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+footer h3 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">WALEED WEB STUDIO</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <h1>We Build Websites That <span>Grow Businesses.</span></h1>
+      <p>
+        Modern, professional and mobile-friendly websites
+        designed to help businesses grow online.
+      </p>
+      <a href="#contact" class="btn">Let's Work Together</a>
+    </div>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>Digital solutions for growing businesses.</p>
+
+      <div class="services">
+  <h3>Business Website</h3>
+  <p>Clean and professional website design for growing businesses.</p>
+</div>
+
+        <div class="service">
+          <h3>Landing Pages</h3>
+          <p>Modern pages to showcase your services.</p>
+        </div>
+
+        <div class="service">
+          <h3>Responsive Design</h3>
+          <p>Websites that work on mobile and desktop.</p>
+        </div>
+      </div>
+    </section>
+
+   
+<section id="contact">
+  <h2>Let's Build Something Great</h2>
+  <p>Have a project? Let's discuss your website.</p>
+
+  <div class="contact-buttons">
+    <a href="https://wa.me/923019056125" target="_blank">
+      Chat on WhatsApp
+    </a>
+
+    <a href="mailto:aaleedkhan73@gmail.com">
+      Send an Email
+    </a>
+  </div>
+</section>
+ 
+
+<section id="portfolio">
+  <h2>Our Recent Work</h2>
+  <p>Explore our website design concepts.</p>
+
+  <div class="services">
+
+    <div class="service">
+      <img src="https://placehold.co/600x350/14213d/ffffff?text=Car+Rental+Website"
+           alt="Car Rental Website Preview"
+           class="portfolio-img">
+      <h3>Car Rental Website</h3>
+      <p>Modern website concept for car rental businesses.</p>
+    </div>
+
+    <div class="service">
+      <img src="https://placehold.co/600x350/1769e0/ffffff?text=Business+Website"
+           alt="Business Website Preview"
+           class="portfolio-img">
+      <h3>Business Website</h3>
+      <p>A clean website concept for small businesses.</p>
+    </div>
+
+    <div class="service">
+      <img src="https://placehold.co/600x350/8b4513/ffffff?text=Restaurant+Website"
+           alt="Restaurant Website Preview"
+           class="portfolio-img">
+      <h3>Restaurant Website</h3>
+      <p>Professional online presence for restaurants.</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+ 
+<footer>
+  <h3>WALEED WEB STUDIO</h3>
+  <p>Building modern digital experiences for growing businesses.</p>
+  <p>© 2026 Waleed Web Studio. All rights reserved.</p>
+</footer>
+
+<a href="https://wa.me/923019056125"
+   class="whatsapp-btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   Chat on WhatsApp
+</a>
+</body>
+</html>
